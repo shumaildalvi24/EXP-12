@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shumail| Resume</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #1a1a2e, #16213e);
+      color: #fff;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 20px 40px;
+      background: linear-gradient(135deg, #0f3460, #533483);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    }
+
+    header h1 {
+      font-size: 2.8em;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      font-size: 1.2em;
+      color: #ddd;
+    }
+
+    nav {
+      background: #0f3460;
+      display: flex;
+      justify-content: center;
+      padding: 15px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffb400;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 2em;
+      color: #ffb400;
+    }
+
+    .about {
+      text-align: center;
+      font-size: 1.1em;
+    }
+
+    .skills, .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .skill, .project {
+      background: #16213e;
+      padding: 20px;
+      border-radius: 12px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .skill:hover, .project:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+    }
+
+    .skill h3, .project h3 {
+      color: #ffb400;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 10px;
+      background: #0f3460;
+      font-size: 1em;
+      color: #ccc;
+    }
+
+    footer a {
+      color: #ffb400;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* Scroll animation */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 1s ease-out, transform 1s ease-out;
+    }
+
+    .fade-in.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Shumail</h1>
+    <p>2nd Year Computer Engineering Student (2025)</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about" class="fade-in">
+    <h2>About Me</h2>
+    <p class="about">
+      Hello! I'm <strong>Shumail</strong>, a passionate <strong>Computer Engineering student</strong> at Shah & Anchor Engineering College. 
+      I enjoy creating interactive web projects, learning new technologies, and exploring the world of coding, AI, and embedded systems.
+    </p>
+  </section>
+
+  <section id="skills" class="fade-in">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill">
+        <h3>Web Development</h3>
+        <p>HTML, CSS, JavaScript, ReactJS, Bootstrap</p>
+      </div>
+      <div class="skill">
+        <h3>Programming</h3>
+        <p>C, C++, Python, Java</p>
+      </div>
+      <div class="skill">
+        <h3>Tools & Platforms</h3>
+        <p>GitHub, VS Code, Arduino, MySQL</p>
+      </div>
+      <div class="skill">
+        <h3>Soft Skills</h3>
+        <p>Teamwork, Creativity, Problem Solving</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="fade-in">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>Parking Assistant System</h3>
+        <p>A sensor-based system using ultrasonic sensors and servo motor to detect parking distance and guide drivers safely.</p>
+      </div>
+      <div class="project">
+        <h3>Dashboard Game Hub</h3>
+        <p>A web app combining a login page, setup page, and mini-games like Tic Tac Toe, using HTML, CSS, JS, and ReactJS.</p>
+      </div>
+      <div class="project">
+        <h3>Plant Watering Simulation</h3>
+        <p>A C graphics project showing automatic watering animation based on soil moisture simulation.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="fade-in">
+    <h2>Contact</h2>
+    <p style="text-align:center;">You can reach me at:</p>
+    <p style="text-align:center;">
+      📧 <a href="mailto:Shumail@example.com" style="color:#ffb400;">Shumail@example.com</a><br>
+      🌐 <a href="https://github.com/Shumail" target="_blank" style="color:#ffb400;">GitHub</a> |
+      💼 <a href="https://linkedin.com/in/Shumail" target="_blank" style="color:#ffb400;">LinkedIn</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 Shumail | Designed with ❤️ and JavaScript</p>
+  </footer>
+
+  <script>
+    // Scroll animation
+    const fadeElements = document.querySelectorAll('.fade-in');
+    function showOnScroll() {
+      const triggerBottom = window.innerHeight * 0.85;
+      fadeElements.forEach(el => {
+        const boxTop = el.getBoundingClientRect().top;
+        if (boxTop < triggerBottom) el.classList.add('show');
+      });
+    }
+    window.addEventListener('scroll', showOnScroll);
+    showOnScroll();
+  </script>
+</body>
+</html>
